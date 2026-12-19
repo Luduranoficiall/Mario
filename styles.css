@@ -11,6 +11,7 @@
     margin: 0 auto;
     position: relative;
     overflow: hidden;
+    touch-action: none;
     background: linear-gradient(#87CEEB, #E0F6FF);
 }
 
@@ -122,4 +123,22 @@ button:hover {
     100% {
         bottom: 0;
     }
+}
+.instrucoes {
+    position: absolute;
+    top: 30vh;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 92vw;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+    line-height: 1.45;
+    color: #064d06;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 0.6rem 0.9rem;
+    border-radius: 12px;
+    z-index: 1;
 }

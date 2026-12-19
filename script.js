@@ -3,6 +3,7 @@ const pipe = document.querySelector('.pipe');
 
 const start = document.querySelector('.start');
 const gameOver = document.querySelector('.game-over');
+const instrucoes = document.querySelector('.instrucoes');
 
 const audioStart = new Audio('./img/sound/audio-theme.mp3');
 const audioGameOver = new Audio('./img/sound/audio-gameover.mp3');
@@ -14,6 +15,7 @@ let loopId = null;
 const startGame = () => {
   pipe.classList.add('pipe-animation');
   start.style.display = 'none';
+  if (instrucoes) instrucoes.style.display = 'none';
 
   audioStart.currentTime = 0;
   audioStart.play();
